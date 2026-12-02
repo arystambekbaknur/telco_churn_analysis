@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "Logistic Regression": {
+      "roc_auc": 0.842,
+      "recall_churn": 0.786
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.843,
+      "recall_churn": 0.513
+    }
+  },
+  "top_drivers": {
+    "Contract": 0.0945,
+    "tenure": 0.0486,
+    "InternetService": 0.0342,
+    "MonthlyCharges": 0.0068,
+    "TotalCharges": 0.0062,
+    "PaymentMethod": 0.0038,
+    "TechSupport": 0.0036,
+    "OnlineSecurity": 0.0027,
+    "PaperlessBilling": 0.0027,
+    "StreamingMovies": 0.0024
+  }
+}

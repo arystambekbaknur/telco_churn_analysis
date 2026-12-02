@@ -1,0 +1,71 @@
+{
+  "patterns": {
+    "overall_churn_pct": 26.5,
+    "segments": {
+      "Contract": {
+        "Month-to-month": 42.7,
+        "One year": 11.3,
+        "Two year": 2.8
+      },
+      "PaymentMethod": {
+        "Electronic check": 45.3,
+        "Mailed check": 19.1,
+        "Bank transfer (automatic)": 16.7,
+        "Credit card (automatic)": 15.2
+      },
+      "InternetService": {
+        "Fiber optic": 41.9,
+        "DSL": 19.0,
+        "No": 7.4
+      },
+      "tenure_group": {
+        "0-12 mo": 47.4,
+        "13-24 mo": 28.7,
+        "25-48 mo": 20.4,
+        "49-72 mo": 9.5
+      },
+      "num_addons": {
+        "1": 45.8,
+        "2": 35.8,
+        "3": 27.4,
+        "4": 22.3,
+        "0": 21.4,
+        "5": 12.4,
+        "6": 5.3
+      }
+    },
+    "median_monthly_charge": {
+      "stayed": 64.42500000000001,
+      "churned": 79.65
+    },
+    "high_risk_segment": {
+      "customers": 954,
+      "share_of_base_pct": 13.5,
+      "churn_rate_pct": 63.1
+    }
+  },
+  "model": {
+    "metrics": {
+      "Logistic Regression": {
+        "roc_auc": 0.842,
+        "recall_churn": 0.786
+      },
+      "Gradient Boosting": {
+        "roc_auc": 0.843,
+        "recall_churn": 0.513
+      }
+    },
+    "top_drivers": {
+      "Contract": 0.0945,
+      "tenure": 0.0486,
+      "InternetService": 0.0342,
+      "MonthlyCharges": 0.0068,
+      "TotalCharges": 0.0062,
+      "PaymentMethod": 0.0038,
+      "TechSupport": 0.0036,
+      "OnlineSecurity": 0.0027,
+      "PaperlessBilling": 0.0027,
+      "StreamingMovies": 0.0024
+    }
+  }
+}
